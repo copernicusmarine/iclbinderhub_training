@@ -1,15 +1,13 @@
 #!/bin/bash
 set -euxo pipefail
 
-wget "https://atlas.mercator-ocean.fr/s/ND6NnwjaHdb7sPB/download" -O training-materials.zip
-mkdir -p Future_Of_The_High_Seas
+wget "https://atlas.mercator-ocean.fr/s/pKqrxZ3QzfaFst8/download" -O training-materials.zip
+mkdir -p Blue_Economy
 
 bsdtar -xf training-materials.zip \
   --strip-components=1 \
-  -C Future_Of_The_High_Seas \
+  -C Blue_Economy \
   "Tutorials/Python Tutorial" \
   "Tutorials/R Tutorial"
 
 rm -f training-materials.zip
-
-Rscript -e "install.packages('ggquiver', repos='https://cloud.r-project.org', dependencies=TRUE, verbose=TRUE)"
