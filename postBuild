@@ -2,6 +2,9 @@
 set -euxo pipefail
 
 wget "https://atlas.mercator-ocean.fr/s/pKqrxZ3QzfaFst8/download" -O training-materials.zip
+cat training-materials.zip
+curl -s https://ifconfig.me   # prints Binder's outgoing IP
+
 mkdir -p Blue_Economy
 
 bsdtar -xf training-materials.zip \
