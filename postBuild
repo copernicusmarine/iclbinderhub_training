@@ -1,16 +1,16 @@
 #!/bin/bash
 set -euxo pipefail
 
-wget "https://atlas.mercator-ocean.fr/s/pKqrxZ3QzfaFst8/download" -O training-materials.zip
-cat training-materials.zip
-curl -s https://ifconfig.me   # prints Binder's outgoing IP
+# wget "https://atlas.mercator-ocean.fr/s/pKqrxZ3QzfaFst8/download" -O training-materials.zip
+# cat training-materials.zip
+# curl -s https://ifconfig.me   # prints Binder's outgoing IP
 
-mkdir -p Blue_Economy
+# mkdir -p Blue_Economy
 
-bsdtar -xf training-materials.zip \
-  --strip-components=1 \
-  -C Blue_Economy \
-  "Tutorials/Python Tutorial" \
-  "Tutorials/R Tutorial"
+# bsdtar -xf training-materials.zip \
+#  --strip-components=1 \
+#  -C Blue_Economy \
+#  "Tutorials/Python Tutorial" \
+#  "Tutorials/R Tutorial"
 
-rm -f training-materials.zip
+# rm -f training-materials.zip
