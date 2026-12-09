@@ -1,5 +1,7 @@
 #!/bin/bash
 set -euxo pipefail
+python -m zipfile -e Tutorials.zip .
+rm Tutorials.zip
 
 # wget "https://atlas.mercator-ocean.fr/s/pKqrxZ3QzfaFst8/download" -O training-materials.zip
 # cat training-materials.zip
