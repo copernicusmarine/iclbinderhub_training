@@ -1,4 +1,4 @@
 #!/bin/bash
 
-cd Blue_Economy
+cd Tutorials
 exec "$@"
